@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Abderrahman Trabelsi</title>
+    <meta name="description" content="Contactez Abderrahman Trabelsi pour un projet, un stage ou une discussion." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Accueil">
+          <span class="brand-mark">AT</span>
+          <span>Abderrahman Trabelsi</span>
+        </a>
+
+        <nav aria-label="Menu principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main container">
+      <section class="section">
+        <div class="section-header">
+          <span class="eyebrow">Contact</span>
+          <h1>Discutons de votre projet</h1>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-card">
+            <h3>Coordonnées</h3>
+            <p>Je suis ouvert aux opportunités de stage, aux projets collaboratifs et aux discussions autour du web, du produit et de l'UX.</p>
+
+            <div class="contact-links">
+              <div class="contact-item">
+                <div class="contact-icon">@</div>
+                <div>
+                  <strong>Email</strong>
+                  <p>abderrahman.trabelsi@example.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">V</div>
+                <div>
+                  <strong>Ville</strong>
+                  <p>Mednine, Tunisie</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">in</div>
+                <div>
+                  <strong>Réseaux</strong>
+                  <p>LinkedIn / GitHub / Behance</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <div class="contact-card">
+            <h3>Envoyer un message</h3>
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="firstName">Prénom</label>
+                  <input id="firstName" name="firstName" type="text" />
+                  <span class="error-message" id="firstNameError" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="lastName">Nom</label>
+                  <input id="lastName" name="lastName" type="text" />
+                  <span class="error-message" id="lastNameError" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" />
+                <span class="error-message" id="emailError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="subject">Objet</label>
+                <select id="subject" name="subject">
+                  <option value="">Choisir un objet</option>
+                  <option value="stage">Stage</option>
+                  <option value="projet">Projet web</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <span class="error-message" id="subjectError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message"></textarea>
+                <span class="error-message" id="messageError" aria-live="polite"></span>
+              </div>
+
+              <div class="success-message" id="formSuccess" aria-live="polite">
+                Votre message a bien été envoyé. Merci pour votre message !
+              </div>
+
+              <button class="button" type="submit">Envoyer</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Abderrahman Trabelsi</p>
+        <div class="social-links" aria-label="Réseaux sociaux">
+          <a href="https://www.linkedin.com/in/abderrahman-trabelsi-043890448/" target="_blank" rel="noreferrer">in</a>
+          <a href="https://github.com/abderrahman-trabelsi" target="_blank" rel="noreferrer">Git</a>
+          <a href="#top">↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Retour en haut">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
